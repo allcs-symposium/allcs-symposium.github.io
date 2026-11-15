@@ -33,6 +33,8 @@ Additional invited speakers may be announced.
 
 We invite presentations on all aspects of theoretical computer science, mathematical logic, algebraic systems, formal language theory, and related fields.
 
+For examples of past talk titles, see the [past symposium pages](../../).
+
 **Registration and talk submission**: Please register using [**this form**](https://docs.google.com/forms/d/e/1FAIpQLSeKo_a6giA1hEJ0dxnUjHsGsetTtWEo-a-uuEcEzdpAe49xOw/viewform) by **December 28 (Monday), 2026**. Registration is also required for participants who wish to attend without giving a talk.
 
 **Talk format**: You may choose between a regular talk (30 minutes, including Q&A) and a short talk (15 minutes). Depending on the number of submissions, talks may be shortened to fit the schedule. 
