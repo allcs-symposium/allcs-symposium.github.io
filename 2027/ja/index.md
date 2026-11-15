@@ -23,7 +23,11 @@
 
 ## 招待講演
 
-決定次第、こちらに掲載いたします。
+* [顧 玉傑](https://researchmap.jp/yujiegu)（九州大学）
+* [洞 龍弥](https://zen.ac.jp/academics/faculty/horaryuya)（ZEN大学）
+* [Toghrul Karimov](https://mpi-sws.org/people/toghs/)（マックス・プランク・ソフトウェアシステム研究所）
+
+招待講演者は今後追加となる場合があります。
 
 ---
 
