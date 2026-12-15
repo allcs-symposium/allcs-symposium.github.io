@@ -31,8 +31,7 @@ locale: en_CA
 * [Yujie Gu](https://researchmap.jp/yujiegu) (Kyushu University)
 * [Ryuya Hora](https://zen.ac.jp/academics/faculty/horaryuya) (ZEN University)
 * [Toghrul Karimov](https://mpi-sws.org/people/toghs/) (Max Planck Institute for Software Systems)
-
-Additional invited speakers may be announced.
+* [Giovanni Soldà](https://giovannisolda.github.io/) (Ghent University)
 
 ---
 
